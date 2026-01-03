@@ -1,0 +1,13 @@
+mysql-connector-python==8.2.0
+vosk==0.3.45
+pyttsx3==2.90
+pyaudio==0.2.14
+
+# Existing dependencies
+customtkinter
+mysql-connector-python
+bcrypt
+
+# New dependencies untuk auto-update
+requests>=2.31.0
+packaging>=23.0
